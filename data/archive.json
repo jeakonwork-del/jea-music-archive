@@ -1,8 +1,30 @@
 {
   "title": "JEA MUSIC ARCHIVE",
   "subtitle": "디제잉 스킬 · 전자음악 행사 · 트랙 큐레이션 · 곡 트렌드",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "items": [
+    {
+      "id": "lilianbilotta-20261130-01",
+      "category": "디제잉 스킬",
+      "title": "아카펠라 루프 + 리버브 전환 (Acap Loop / Reverb)",
+      "sourceHandle": "Lilian Bilotta (Facebook 릴스)",
+      "sourceUrl": "https://www.facebook.com/reel/1644926364005721",
+      "savedDate": "2026-11-30",
+      "postedDate": "2026-10-18",
+      "tags": ["DJTransition", "AcapLoop", "Reverb", "디제잉스킬", "하우스", "페이스북릴스"],
+      "summary": "아카펠라 한 소절을 루프로 묶어 리버브에 띄우고, 그 잔향이 남아 있는 사이 다음 트랙으로 넘기는 'Acap Loop / Reverb' 전환. My Humps(Black Eyed Peas) 아카펠라를 Love Parade(Cassian·YOTTO·Da Hool) 위로 넘기는 21초 시연으로, 상단에 전환 유형과 난이도(MEDIUM) 카드를 띄우고 손이 움직이는 지점마다 자막을 붙여 보여준다.",
+      "highlights": [
+        "전환 유형 ACAP LOOP / REVERB · 난이도 MEDIUM — 영상 상단 카드에 표기된 그대로",
+        "아웃고잉 덱 파형에 아카펠라 구간을 짧은 루프로 잡아 두고(노란 루프 박스), FX 리버브를 걸어 잔향을 길게 남긴다",
+        "잔향이 울리는 사이 채널 쪽을 내려 버리는 'FADER OFF' 자막 — 곡이 끊기지 않고 공간만 바뀌는 느낌으로 다음 트랙에 몸을 넘긴다",
+        "배경은 Pioneer DJ 컨트롤러 + 아이패드 듀얼덱 앱 조합. 파형 위 '7.2 Bars → 1.2 Bars' 마디 카운터로 믹스 지점을 미리 맞춰 두는 화면 구성",
+        "Lilian Bilotta는 DJ 트랜지션을 매일 한 편씩 올리는 계정으로, 캡션에서도 'echo·reverb·filter 등 원하는 이펙트로 바꿔 실험해 보라'고 안내. 조회 9.9만·좋아요 1.4만·댓글 33(2026-11-30 확인)"
+      ],
+      "tracks": [
+        { "no": 1, "title": "My Humps", "artist": "Black Eyed Peas", "duration": "" },
+        { "no": 2, "title": "Love Parade", "artist": "Cassian, YOTTO, Da Hool", "duration": "" }
+      ]
+    },
     {
       "id": "ao3ee-20261128-01",
       "category": "트랙 큐레이션",
