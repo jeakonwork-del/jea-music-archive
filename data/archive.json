@@ -4,6 +4,34 @@
   "updatedAt": "2026-12-12",
   "items": [
     {
+      "id": "kayeonana-20261118-01",
+      "category": "트랙 큐레이션",
+      "title": "혹시 주혜린 좋아하세요? — 주혜린 취향의 4곡 (가연)",
+      "sourceHandle": "@kayeonana (가연)",
+      "sourceUrl": "https://www.instagram.com/reel/Df4OmBktiVY/",
+      "spotifyUrl": "https://open.spotify.com/playlist/7rVG9ElDVDqOd12B0rU7qj",
+      "savedDate": "2026-12-12",
+      "postedDate": "2026-11-18",
+      "tags": ["K-indie", "R&B", "주혜린취향", "인디팝", "가연", "인스타릴스", "스포티파이연동"],
+      "summary": "인스타그램 @kayeonana(가연)이 '주혜린 붐은 왔다'라는 캡션으로 올린 61초 릴스. 셀프촬영 위로 곡 카드를 겹쳐 올리는 콜라주 구성으로, '혹시 [주혜린] 좋아하세요? 이 음악들도 좋아하실 거예요'라는 훅으로 시작해 곡마다 앨범 아트 카드와 한 줄 평 자막을 붙여 4곡을 소개한다. 주혜린의 취향으로 묶은 K-indie·R&B 4곡과 말미에 함께 추천한 에레나의 수록곡 2개까지 스포티파이 플레이리스트로 담았다(6곡 21분 7초).",
+      "highlights": [
+        "오프닝은 '혹시 [주혜린 프로필] 좋아하세요? 이 음악들도' — 캡션에 @joohyelyn(주혜린), @yonnjus(강연주), @tomatomat.exe(토마토맛)를 직접 태그했다",
+        "릴스 순서대로 4곡: 눈물을 참고 Dance!(강연주) → 토마노바 - English ver.(토마토맛) → Green Tea(The Green Tea) → 밤, 테라스 Night, Terrace(에레나)",
+        "곡별 자막 요지: 1번 '시부야 케이가 취향이시라면 분명 땀에 드실 곡' / 2번 '토마토맛인데 설탕 부린 토마토맛 이럴까요' / 3번 '이미 주혜린st를 좋아하는 분들에겐 입소문 탄 곡', '역주행 시켜드려야함' / 4번 '보사노바·재즈·팝이 오묘하게 몽환적으로 섞인 알앤비', '시적인 가사도 너무 아름다워요'",
+        "마지막 카드 '하얀색 행진곡, Good Night Sweet Heart 도 추천드립니다' — 에레나의 앨범 'Say Hello to Every Summer' 수록곡 2개를 플레이리스트 5·6번으로 함께 담았다",
+        "릴스에 붙은 믹스에는 오프닝 BGM으로 차이콥스키 호두까기인형 'Dance of the Reed Flutes'(Vladimir Fedoseev·Moscow Radio Symphony Orchestra)가 표기돼 있다 — 추천곡이 아니라 인트로 배경음이라 플레이리스트에서는 제외",
+        "영상 포맷: 거울처럼 원형으로 잘린 셀프촬영 위에 스트로베리 케이크 사진, 영양성분표 패러디, 앨범 커버를 콜라주로 겹치고 하단에 큰 자막을 얹는 구성. 좋아요 1,826·댓글 25(2026-12-12 확인), 댓글은 '그린티 붐은 온다!!', '에레나 정!!', '강연주님 곧 뜰거같음 진짜 음질 죽임' 같은 반응"
+      ],
+      "tracks": [
+        { "no": 1, "title": "눈물을 참고 Dance!", "artist": "강연주 (Yeonjoo Kang)", "duration": "2:20" },
+        { "no": 2, "title": "토마노바 - English ver.", "artist": "토마토맛 (Tomatomat)", "duration": "2:30" },
+        { "no": 3, "title": "Green Tea", "artist": "The Green Tea", "duration": "4:07" },
+        { "no": 4, "title": "밤, 테라스 Night, Terrace", "artist": "에레나 Elena", "duration": "4:14" },
+        { "no": 5, "title": "하얀색 행진곡 White Marching Song", "artist": "에레나 Elena", "duration": "4:59" },
+        { "no": 6, "title": "Good Night Sweet Heart", "artist": "에레나 Elena", "duration": "2:55" }
+      ]
+    },
+    {
       "id": "yosm-20261210-01",
       "category": "트랙 큐레이션",
       "title": "혼자 듣기엔 아까운 요즘 음악들",
