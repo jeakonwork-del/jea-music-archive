@@ -1,8 +1,34 @@
 {
   "title": "JEA MUSIC ARCHIVE",
   "subtitle": "디제잉 스킬 · 전자음악 행사 · 트랙 큐레이션 · 곡 트렌드",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-18",
   "items": [
+    {
+      "id": "qpalzm-20261216-01",
+      "category": "트랙 큐레이션",
+      "title": "실용음악과생이 요즘 무한반복하는 노래",
+      "sourceHandle": "@qpalzm__._0283 (김지안(태영))",
+      "sourceUrl": "https://www.instagram.com/reel/DhArL2cNcLb/",
+      "spotifyUrl": "https://open.spotify.com/playlist/4NA0GBxjm8W7FFPH1sAYyH",
+      "savedDate": "2026-12-18",
+      "postedDate": "2026-12-16",
+      "tags": ["UK Garage", "하우스", "댄스팝", "실용음악과", "인스타릴스", "스포티파이연동"],
+      "summary": "인스타그램 @qpalzm__._0283(김지안(태영))이 '실용음악과생이 요즘 무한반복하는 노래'라는 캡션으로 올린 릴스. 실용음악과 학생인 크리에이터가 요즘 무한 반복 재생한다는 4곡을 아이폰 음악 플레이어 화면(앨범 아트·곡명·아티스트·재생 바)으로 한 곡씩 보여 주는 구성이다. UK 개러지·하우스 계열 4곡을 릴스 순서대로 스포티파이 플레이리스트에 담았다(4곡 12분 37초).",
+      "highlights": [
+        "캡션: \"실용음악과생이 요즘 무한반복하는 노래 🎧 여러분 플레이리스트에도 넣어보세요\" — 해시태그 #노래추천 #플레이리스트 #실용음악과 #fyp",
+        "릴스 순서대로 4곡: Bad(Bill Bond) → Back To U(runThis) → FELT SO GOOD(JEV) → boy you look good(Flourish, PRVNA)",
+        "영상 포맷: 아이폰 음악 플레이어 화면을 그대로 담은 구성 — 곡마다 앨범 아트 아래 곡명·아티스트와 재생 진행 바를 띄우고, 오프닝에는 '실용음악과생이 추천하는' 자막이 지나간다",
+        "1번 Bad: Bill Bond가 GS Dubs로 2023년 9월 15일 낸 싱글(UK Garage / Bassline, 3:24) — 릴스에 나온 GS Dubs 커버의 싱글 음원을 담았다",
+        "2번 Back To U: runThis가 2026년 12월 4일 Bamboo Artists로 낸 싱글(3:22) / 3번 FELT SO GOOD: JEV가 2025년 4월 11일 Speed Dial Records로 낸 하우스 트랙(3:01) / 4번 boy you look good: Flourish·PRVNA가 2026년 9월 11일 So Skint. Records로 낸 싱글(2:50)",
+        "댓글 반응: '하우스 조아', '백투유 뭘좀 아시네', '디깅 맛잇다', 'Back To U 저 색바랜 앨범커버랑 멜로디라인이 향수 불러일으켜서 런닝할 때 들으면 청춘달리기 되더라구요' 등. 좋아요 1.3천·댓글 13(2026-12-18 확인)"
+      ],
+      "tracks": [
+        { "no": 1, "title": "Bad", "artist": "Bill Bond", "duration": "3:24" },
+        { "no": 2, "title": "Back To U", "artist": "runThis", "duration": "3:22" },
+        { "no": 3, "title": "FELT SO GOOD", "artist": "JEV", "duration": "3:01" },
+        { "no": 4, "title": "boy you look good", "artist": "Flourish, PRVNA", "duration": "2:50" }
+      ]
+    },
     {
       "id": "kayeonana-20261118-01",
       "category": "트랙 큐레이션",
