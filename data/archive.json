@@ -1,8 +1,33 @@
 {
   "title": "JEA MUSIC ARCHIVE",
   "subtitle": "디제잉 스킬 · 전자음악 행사 · 트랙 큐레이션 · 곡 트렌드",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-31",
   "items": [
+    {
+      "id": "philharrismusic-20261229-01",
+      "category": "디제잉 스킬",
+      "title": "같은 속도·같은 볼륨으로 양쪽 베이스라인 다 켜기 — Firestarter × Kuliki (Boiler Room: Tokyo)",
+      "sourceHandle": "@philharrismusic (Phil Harris)",
+      "sourceUrl": "https://www.instagram.com/reel/DhiIs98hLON/",
+      "savedDate": "2026-12-31",
+      "postedDate": "2026-12-29",
+      "tags": ["디제잉스킬", "DJTransition", "더블드랍", "BoilerRoom", "YousukeYukimatsu", "TheProdigy", "LockedClub", "인스타릴스"],
+      "summary": "인스타그램 @philharrismusic(Phil Harris — 하우스 DJ·프로듀서)이 65초로 짚은 디제잉 분석 릴스. Yousuke Yukimatsu(¥ØU$UK€ ¥UK1MAT$U)의 Boiler Room: Tokyo 셋에서 화제가 된 The Prodigy <Firestarter (Empirion Mix)>와 Locked Club <P19B3 Kuliki>의 겹치기를 두고 '이게 실제로 가능한 일이냐'고 묻는다. 핵심은 두 트랙의 속도(BPM)를 똑같이 맞추고 볼륨도 그대로 올린 채, 보통 DJ라면 피하는 양쪽 베이스라인(로우)을 동시에 켜 버리는 더블링 — 저역이 겹쳐 뭉개지는 대신 강렬한 에너지와 거친 질감이 나오는 지점을 짚는다. 캡션에는 두 곡이 'firestarter - Emporium mix', 'locked Club -Kuliki'로 적혀 있지만 실제 음원은 Firestarter (Empirion Mix)와 P19B3 Kuliki다.",
+      "highlights": [
+        "캡션: \"Is this actually possible? 🤯 The two tracks being played here are firestarter - Emporium mix and locked Club -Kuliki. Yousuke Yuk1matsus boiler room is one of the most popular Boiler Room sets of all time!\" — 해시태그 #yousukeyukimatsu #BoilerRoom #DJ #djing",
+        "릴스 구성: 타일 벽 스튜디오의 Pioneer DJ 데크 앞에 선 Phil Harris(부엉이 모자·라벤더 맨투맨)가 Boiler Room: Tokyo 실황을 끼워 넣으며 번호를 붙여 설명 — 화면에 '2. I MEAN: SAME SPEED / BPM 🤯' 카드, 'SAME VOLUME AND' → 'THE FIRESTARTER' 자막",
+        "핵심 포인트: 두 트랙의 속도(BPM)를 같게 맞추고 볼륨도 그대로 올린 채 양쪽 베이스라인(로우)을 모두 켠 더블링 — 보통은 저역이 겹쳐 뭉개지니 한쪽 로우를 내리는데, 여기서는 그 겹침을 의도적으로 밀어붙여 에너지와 거친 질감을 만든다",
+        "댓글에서도 'intentionally left both basslines turned up'(일부러 양쪽 베이스라인을 다 올려 뒀다), 믹서가 레드존까지 치솟아 디스토션까지 난다는 반응이 오간다",
+        "원본 셋: ¥ØU$UK€ ¥UK1MAT$U | Boiler Room: Tokyo — 2024년 11월 9일 도쿄 공연을 담아 2025년 1월 16일 Boiler Room 유튜브에 공개한 59분 55초 세트(2026년 12월 기준 2,180만 회 넘게 재생). 셋 안에서는 13:33 Firestarter (Empirion Mix) → 19:50 Kuliki 순서이고, DJ Mag은 이 두 곡의 겹침을 '그의 시그니처 믹스'로 꼽았다",
+        "The Prodigy — Firestarter (Empirion Mix): 1996년 3월 18일 XL Recordings 12인치 'Firestarter'의 B면(XLT 70)에 실린 Empirion 리믹스(7:49). 원곡을 테크노·레이브 쪽으로 무겁게 비튼 버전으로, Yukimatsu는 Ultra Miami 2026 트랙리스트(48:57)에도 이 버전을 올렸다. 캡션의 'Emporium mix'는 오타",
+        "Locked Club — P19B3 Kuliki: 러시아 일렉트로 펑크 듀오(Dima Nova, Ilya Gadaev)가 2021년 12월 3일 Private Persons EP 'Egipet'(PRIVATEPERSONS019) B3에 바이닐 한정으로 넣은 트랙(3:16). 캡션의 'locked Club -Kuliki'가 이 곡으로, 공개 트랙리스트에는 'P19B3 Kuliki'로 적힌다",
+        "캡처로 확인한 댓글: 'As pessoas gostam disso! Barulho, sujeira e distorção 😂'(사람들이 이걸 좋아한다니! 소음, 때, 디스토션), 'This is what people actually dancing looks like' — 좋아요 2.4만·댓글 141·65.4초(2026-12-31 확인)"
+      ],
+      "tracks": [
+        { "no": 1, "title": "Firestarter (Empirion Mix)", "artist": "The Prodigy", "duration": "7:49" },
+        { "no": 2, "title": "P19B3 Kuliki", "artist": "Locked Club", "duration": "3:16" }
+      ]
+    },
     {
       "id": "mainstageedm-20261216-01",
       "category": "행사 · 축제",
